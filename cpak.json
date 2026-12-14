@@ -4,7 +4,7 @@
   "name": "Devtools",
   "description": "Common development utilities.",
   "version": "1.82.2",
-  "image": "ghcr.io/containerpak/devtools@sha256:3533b90428b1cfbc310a4ffb100293935c89605c18751f70dee47d4ad1648126",
+  "image": "ghcr.io/containerpak/devtools@sha256:d389bfe9300f330da926eabd8cfe5d9bce5a642cd3e50b26fbabc7acbde85d80",
   "binaries": [
     "/usr/bin/git"
   ],
